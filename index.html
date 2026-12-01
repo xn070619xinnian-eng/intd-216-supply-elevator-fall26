@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supply Elevator</title>
+    
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <header>
+        <img src="images/image-1.jpg" alt="Describe the image">
+        <h1>Supply Elevator</h1>
+        <p>A simple lift for delivering supplies to remote fire lookout towers.</p>
+        <nav>
+            <ul>
+                <li><a href="#what">What it is</a></li>
+                <li><a href="#who">Who it's for</a></li>
+                <li><a href="#how">How it works</a></li>
+                <li><a href="#remix">The remix</a></li>
+                <li><a href="#made">How it was made</a></li>
+                <li><a href="https://github.com/">Source on Github</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="what">
+            <h2>What it is</h2>
+             <p>The Supply Elevator is an Arduino-controlled lifting system designed to transport essential supplies between the ground and a fire lookout tower. 
+                It uses a small elevator compartment, vertical guide rails, a cable and pulley system, a DC gear motor, and push buttons located at both the ground 
+                and tower levels. By pressing a button, a worker can send the compartment up or down without carrying supplies along the tower stairs. The project 
+                combines basic mechanical components with Arduino programming to create a practical way of moving equipment and everyday necessities in a remote 
+                working environment.</p>
+                <figure>
+                    <img src="images/1.jpg" alt="Describe the image"> 
+                    <figcaption>Fire lookout tower model.</figcaption>
+                </figure>
+        </section>
+            
+
+        <section id="who">
+            <h2>Who it's for</h2>
+             <p>Fire lookout workers are stationed in remote towers, often spending long periods monitoring the surrounding landscape for signs of wildfires. Their 
+                responsibilities include observing weather conditions, maintaining equipment, and staying alert throughout their shifts. During the day, they may 
+                need supplies such as food, water, tools, and other equipment stored at the bottom of the tower. Retrieving these items requires repeatedly climbing 
+                the stairs, sometimes while carrying several things at once. This can become physically tiring and time-consuming, especially for workers who spend 
+                most of their shifts alone.<br><br> The Supply Elevator provides a more convenient way to transport supplies between the ground and the cabin. Workers 
+                can place their belongings inside the compartment and press a button to send them up the tower. A second set of controls inside the cabin allows them 
+                to send the elevator back down when needed. Beyond reducing physical strain and saving time, the project is also designed with the intention of making 
+                fire lookout work more accessible to people with disabilities or mobility limitations, potentially allowing a wider range of individuals to participate 
+                in this field.</p>
+
+        </section>
+            
+
+        <section id="how">
+            <h2>How it works</h2>
+             <p>The Supply Elevator uses an Arduino board to receive button inputs and control a DC gear motor through a motor driver. When a worker presses a button 
+                at either the ground or tower level, the Arduino sends a signal to activate the motor. At the top of the structure, a pulley guides the cable and changes 
+                its direction so the compartment can travel vertically along the guide rails. To lower the compartment, the motor reverses its rotation, allowing the cable 
+                to unwind and the elevator to descend. The guide rails help keep the compartment aligned and prevent excessive swinging during movement. Once the elevator 
+                reaches its intended destination, the motor stops and the compartment can be loaded or unloaded before the next trip.</p>
+
+                <figure>
+                    <img src="images/2.jpg" alt="Describe the image"> 
+                    <figcaption>Button, motor, pulley.</figcaption>
+                </figure>
+        </section>
+            
+
+        <section id="remix">
+            <h2>The remix</h2>
+             <p>1. ARDUINO STARTER PROJECT 07 – Keyboard Instrument <br><br> The piezo component used in the keyboard instrument project introduced the possibility of incorporating 
+                audio feedback into the Supply Elevator. Similar sound feedback could notify users when the elevator begins moving or reaches its destination, making the 
+                interaction easier to understand.<br><br> 2. ARDUINO STARTER PROJECT 10 – Motorized Pin Wheel <br><br> The motorized pin wheel introduced the use of an H-bridge to 
+                control the direction of a DC motor. This was essential to the elevator concept because the motor needs to rotate in both directions to raise and lower 
+                the supply compartment. By combining motor control with a pulley system, the original rotating mechanism was adapted into a vertical transportation system.</p>
+
+                <figure>
+                    <img src="images/3.jpg" alt="Describe the image">
+                    <figcaption>Project 7 , project 9.</figcaption>
+                </figure>
+        </section>
+    
+            
+
+        <section id="made">
+            <h2>How it was made</h2>
+             <p>Me and my partner began by brainstorming ways to make daily tasks easier for people working in fire lookout towers. After choosing the Supply Elevator 
+                concept, we sketched the tower and lifting mechanism from different perspectives to explore the cabin, elevator compartment, guide rails, cable route, 
+                and motor placement. These drawings helped us understand how the separate parts could fit together.<br><br> We then built a cardboard prototype to test 
+                the overall proportions and physical layout before moving to the final wooden structure. This allowed us to experiment with the cabin dimensions, roof 
+                shape, elevator position, and compartment size while the design was still easy to change. After refining the physical model, we measured its components 
+                and transferred the dimensions into Adobe Illustrator to create digital templates for cutting and assembly.<br><br> Throughout the process, we encountered 
+                several challenges involving measurements, mechanical connections, and the lifting mechanism. Translating our initial sketches into a physical model 
+                required adjusting the dimensions of the cabin, roof, and elevator to ensure everything fit together. Connecting the dc motor to the cable drum was another 
+                challenge, as I had to figure out how to securely attach the string and keep it winding evenly around the spool. During testing, we also noticed that the 
+                motor struggled to hold the elevator near the top, causing the compartment to slip or fall. This helped us understand the importance of different motors, 
+                weight distribution, cable tension, and structural support when designing a mechanical system.</p>
+
+                <figure>
+                    <img src="images/4.jpg" alt="Describe the image"> 
+                    <figcaption>Sketches, Arduino, laser cutting, cardboard prototype, Adobe Illustrator.</figcaption>
+                </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>Page by Leo. Device made with Roy.</p>
+
+        <p>INTD-216, Emily Carr University, Fall 2026</p>
+
+        <p>Hand-coded in HTML and CSS</p>
+
+        <p><a href="https://github.com/">Source on Github</a></p>
+    </footer>
+
+</body>
+</html>
+
+
